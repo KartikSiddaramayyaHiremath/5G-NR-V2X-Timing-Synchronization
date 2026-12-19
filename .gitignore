@@ -1,0 +1,48 @@
+# Vivado / Vitis HLS build & generated directories
+*.runs/
+*.cache/
+*.sim/
+*.hw/
+*.gen/
+*.ip_user_files/
+*.Xil/
+.Xil/
+solution*/
+_ide/
+.metadata/
+.settings/
+
+# Vivado / Vitis temporary, log, and binary artifacts
+*.jou
+*.log
+*.str
+*.dmp
+*.xsa
+*.pb
+*.rpt
+*.dcp
+*.backup.*
+vivado*.jou
+vivado*.log
+vitis_hls*.log
+webtalk*
+usage_statistics_webtalk.*
+
+# Python & Jupyter caches / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+venv*/
+.venv*/
+env/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
